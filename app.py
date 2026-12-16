@@ -9,7 +9,7 @@ model=tf.keras.models.load_model("mnist_cnn.keras")
 #create web application
 
 st.title("MNIST Digit Classifier")
-st.right("Upload a handwritten digit image")
+st.write("Upload a handwritten digit image")
 
 # upload image
 

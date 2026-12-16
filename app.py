@@ -40,7 +40,7 @@ if upload_file is not None:
 
 
 #display result
-st.success(f"predicted digit:{predict_image}")
+st.success(f"predicted digit:{predict_digit}")
 
 st.write(f"Confidence:{confidence:2f}%")
 

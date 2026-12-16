@@ -21,22 +21,22 @@ if upload_file is not None:
   image=image.resize((28,28))
 
 #convert image to array
+  image_array = np.array(image)
+  image_array = 255 - image_array
 
-image_array=255-image_array
-
-#normalize image
-
-image_array= image_array/255.0
-
-#reshape image
-
-image_array=image_array.reshape(1,28,28,1)
-
-
-#predict image
-
-prediction=model.predict(image_array)
-predict_digit=np.argmax(prediction)*100
+  #normalize image
+  
+  image_array= image_array/255.0
+  
+  #reshape image
+  
+  image_array=image_array.reshape(1,28,28,1)
+  
+  
+  #predict image
+  
+  prediction=model.predict(image_array)
+  predict_digit=np.argmax(prediction)*100
 
 
 #display result

@@ -36,8 +36,9 @@ if upload_file is not None:
   #predict image
   
   prediction=model.predict(image_array)
-  predict_digit=np.argmax(prediction)*100
-
+  predict_digit=np.argmax(prediction)
+   
+  confidence = np.max(prediction) * 100
 
 #display result
 st.success(f"predicted digit:{predict_digit}")
